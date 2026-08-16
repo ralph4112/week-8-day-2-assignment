@@ -1,0 +1,9 @@
+node_modules
+.env
+*.db
+*.db-journal
+.DS_Store
+server/.agents
+server/.claude
+server/.windsurf
+server/skills-lock.json
